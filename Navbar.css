@@ -1,0 +1,129 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px;
+  height: 70px;
+  border: 1px solid black;
+}
+
+
+/* Logo */
+.logo img {
+  height: 100px;
+  width: auto;
+  display: block;
+
+
+}
+
+/* Menu Center */
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  font-size: 15px;
+  padding: 0;
+  margin: 0;
+}
+
+/* Each li */
+.menu li {
+  cursor: pointer;
+ 
+}
+
+/* Right side button */
+.enquire-btn {
+  background: #caa052;
+  border: none;
+  padding: 10px ;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.svg {
+  display: flex;
+  gap: 9px;
+  
+}
+.svg svg{
+
+  margin-top: 8px;
+}
+
+/* =========================
+   Responsive Design
+========================= */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .navbar {
+    padding: 0 30px;
+  }
+
+  .menu {
+    gap: 20px;
+    font-size: 14px;
+  }
+
+  .logo img {
+    height: 80px;
+  }
+}
+
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  .navbar {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 15px 20px;
+  }
+
+  .logo img {
+    height: 70px;
+  }
+
+  .menu {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .enquire-btn {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  .svg svg {
+    margin-top: 0;
+  }
+}
+
+
+/* Small Mobile */
+@media (max-width: 480px) {
+
+  .navbar {
+    padding: 10px 15px;
+  }
+
+  .logo img {
+    height: 60px;
+  }
+
+  .menu {
+    gap: 10px;
+    font-size: 13px;
+  }
+
+  .enquire-btn {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+}

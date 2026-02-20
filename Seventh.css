@@ -1,0 +1,171 @@
+.luxury-section {
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  background: #f5f5f5;
+  font-family: "Poppins", sans-serif;
+}
+
+.luxury-card {
+  display: flex;
+  max-width: 1100px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+/* LEFT */
+.luxury-content {
+  width: 50%;
+  padding: 50px;
+}
+
+.location {
+  color: #c9a24d;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.luxury-content h2 {
+  font-size: 28px;
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+.rating {
+  color: #c9a24d;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.rating span {
+  color: #666;
+  margin-left: 6px;
+}
+
+.desc {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.tags span {
+  background: #f2f2f2;
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 3px;
+}
+
+.exclusive-box {
+  background: #f4efe6;
+  padding: 15px;
+  border-left: 3px solid #c9a24d;
+  margin-bottom: 30px;
+}
+
+.exclusive-title {
+  color: #c9a24d;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.exclusive-text {
+  font-size: 13px;
+  color: #555;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.from {
+  font-size: 11px;
+  color: #999;
+}
+
+.price-row h4 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.price-row span {
+  font-size: 12px;
+  color: #777;
+}
+
+.view-btn {
+  background: #c9a24d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.view-btn:hover {
+  background: #b8913f;
+}
+
+/* RIGHT IMAGE */
+.luxury-image {
+  position: relative;
+  width: 50%;
+}
+
+.luxury-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Badge */
+.badge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: #c9a24d;
+  color: #fff;
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+/* Heart Glass Effect */
+.heart {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .luxury-card {
+    flex-direction: column;
+  }
+
+  .luxury-content,
+  .luxury-image {
+    width: 100%;
+  }
+}
